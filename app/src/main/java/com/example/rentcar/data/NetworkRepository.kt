@@ -12,13 +12,12 @@ class NetworkRepository(private val context: Context) {
                     as ConnectivityManager
 
         val network = connectivityManager.activeNetwork
+
         val capabilities =
             connectivityManager.getNetworkCapabilities(network)
 
         return capabilities?.hasCapability(
             NetworkCapabilities.NET_CAPABILITY_INTERNET
-        ) == true && capabilities.hasCapability(
-            NetworkCapabilities.NET_CAPABILITY_VALIDATED
-        )
+        ) == true
     }
 }

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFFFFF" android:gravity="center"
+    android:orientation="vertical" android:padding="28dp">
+    <TextView
+        android:layout_width="100dp" android:layout_height="100dp"
+        android:background="#E9F5EC" android:gravity="center"
+        android:text="✓" android:textColor="#238342"
+        android:textSize="58sp" android:textStyle="bold" />
+    <TextView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="26dp" android:gravity="center"
+        android:text="Регистрация успешна!" android:textColor="#291642"
+        android:textSize="24sp" android:textStyle="bold" />
+    <TextView
+        android:id="@+id/tvSuccessDescription"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:gravity="center"
+        android:text="Ваш аккаунт создан." android:textColor="#777777"
+        android:textSize="14sp" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSuccessContinue"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:layout_marginTop="36dp" android:text="Далее"
+        android:textAllCaps="false" app:backgroundTint="#291642"
+        app:cornerRadius="8dp" />
+</LinearLayout>

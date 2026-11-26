@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFFFFF" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <TextView
+            android:id="@+id/tvRegister3Back"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:padding="8dp" android:text="‹ Назад"
+            android:textColor="#291642" android:textSize="16sp" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center"
+            android:text="Документы" android:textColor="#291642"
+            android:textSize="23sp" android:textStyle="bold" />
+        <ImageView
+            android:id="@+id/ivProfilePreview"
+            android:layout_width="88dp" android:layout_height="88dp"
+            android:layout_gravity="center" android:layout_marginTop="18dp"
+            android:background="#EEEEEE" android:contentDescription="Фото профиля"
+            android:scaleType="centerCrop" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChooseProfilePhoto"
+            android:layout_width="match_parent" android:layout_height="46dp"
+            android:layout_marginTop="8dp"
+            android:text="Добавить фото профиля (необязательно)"
+            android:textAllCaps="false" android:textColor="#291642"
+            app:backgroundTint="#FFFFFF" app:cornerRadius="8dp"
+            app:strokeColor="#D8D8D8" app:strokeWidth="1dp" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Номер водительского удостоверения (10 символов)"
+            app:boxBackgroundMode="outline">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLicenseNumber"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="text" android:maxLength="10" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="Дата выдачи (DD/MM/YYYY)"
+            app:boxBackgroundMode="outline"
+            app:startIconDrawable="@android:drawable/ic_menu_my_calendar">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLicenseIssueDate"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:focusable="false" android:clickable="true"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Фото водительского удостоверения"
+            android:textColor="#555555" android:textSize="14sp" />
+        <ImageView
+            android:id="@+id/ivLicensePreview"
+            android:layout_width="match_parent" android:layout_height="105dp"
+            android:layout_marginTop="6dp" android:background="#F2F2F2"
+            android:contentDescription="Фото водительского удостоверения"
+            android:scaleType="centerInside" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChooseLicensePhoto"
+            android:layout_width="match_parent" android:layout_height="46dp"
+            android:layout_marginTop="7dp" android:text="Загрузить фото"
+            android:textAllCaps="false" android:textColor="#291642"
+            app:backgroundTint="#FFFFFF" app:cornerRadius="8dp"
+            app:strokeColor="#D8D8D8" app:strokeWidth="1dp" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Фото паспорта"
+            android:textColor="#555555" android:textSize="14sp" />
+        <ImageView
+            android:id="@+id/ivPassportPreview"
+            android:layout_width="match_parent" android:layout_height="105dp"
+            android:layout_marginTop="6dp" android:background="#F2F2F2"
+            android:contentDescription="Фото паспорта"
+            android:scaleType="centerInside" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChoosePassportPhoto"
+            android:layout_width="match_parent" android:layout_height="46dp"
+            android:layout_marginTop="7dp" android:text="Загрузить фото"
+            android:textAllCaps="false" android:textColor="#291642"
+            app:backgroundTint="#FFFFFF" app:cornerRadius="8dp"
+            app:strokeColor="#D8D8D8" app:strokeWidth="1dp" />
+        <TextView
+            android:id="@+id/tvRegister3Error"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:textColor="#B00020"
+            android:textSize="13sp" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegister3Next"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="20dp" android:layout_marginBottom="14dp"
+            android:text="Далее" android:textAllCaps="false"
+            app:backgroundTint="#291642" app:cornerRadius="8dp" />
+    </LinearLayout>
+</ScrollView>
