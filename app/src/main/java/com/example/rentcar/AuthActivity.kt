@@ -75,7 +75,13 @@ class AuthActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (!handleOAuthCallback(intent)) showChoiceScreen()
+        if (!handleOAuthCallback(intent)) {
+            if (intent.getBooleanExtra("show_login", false)) {
+                showLoginScreen()
+            } else {
+                showChoiceScreen()
+            }
+        }
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -379,7 +385,13 @@ class AuthActivity : AppCompatActivity() {
                 val result = AuthRepository.signUp(regEmail, regPassword, metadata)
                 val token = result.optString("access_token")
                 runOnUiThread {
-                    val edit = prefs.edit().putString("session_email", regEmail)
+                    val edit = prefs.edit()
+                        .putString("session_email", regEmail)
+                        .putString("registered_first_name", firstName)
+                        .putString("registered_last_name", lastName)
+                        .putString("registered_middle_name", middleName)
+                        .putString("birth_date", birthDate)
+                        .putString("gender", gender)
                         .putString("profile_photo_uri", profileUri?.toString())
                         .putString("license_photo_uri", licenseUri?.toString())
                         .putString("passport_photo_uri", passportUri?.toString())

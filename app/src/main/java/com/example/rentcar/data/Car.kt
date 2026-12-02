@@ -1,0 +1,16 @@
+package com.example.rentcar.data
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class Car(
+    val id: Long,
+    val brand: String,
+    val model: String,
+    val year: Int,
+    val transmission: String,
+
+    @SerialName("price_per_day")
+    val pricePerDay: Int
+)
