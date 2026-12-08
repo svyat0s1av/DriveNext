@@ -19,67 +19,46 @@ class SettingsActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_settings)
-
-        setupProfile()
         setupMenu()
         setupBottomNavigation()
+        findViewById<View>(R.id.cardSettingsProfile).setOnClickListener {
+            startActivity(Intent(this, ProfileActivity::class.java))
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        setupProfile()
     }
 
     private fun setupProfile() {
-        val firstName = prefs.getString(
-            "registered_first_name", ""
-        ).orEmpty()
-
-        val lastName = prefs.getString(
-            "registered_last_name", ""
-        ).orEmpty()
-
-        val email = prefs.getString(
-            "session_email", ""
-        ).orEmpty()
-
+        val firstName = prefs.getString("registered_first_name", "").orEmpty()
+        val lastName = prefs.getString("registered_last_name", "").orEmpty()
+        val email = prefs.getString("session_email", "").orEmpty()
         val fullName = listOf(firstName, lastName)
             .filter { it.isNotBlank() }
             .joinToString(" ")
-            .ifBlank {
-                email.substringBefore("@")
-                    .ifBlank { "Пользователь" }
-            }
+            .ifBlank { email.substringBefore("@").ifBlank { "Пользователь" } }
 
-        findViewById<TextView>(R.id.tvSettingsName).text =
-            fullName
+        findViewById<TextView>(R.id.tvSettingsName).text = fullName
+        findViewById<TextView>(R.id.tvSettingsEmail).text = email
 
-        findViewById<TextView>(R.id.tvSettingsEmail).text =
-            email
-
-        val avatar = findViewById<ImageView>(
-            R.id.ivSettingsAvatar
-        )
-
-        val photo = prefs.getString(
-            "profile_photo_uri", null
-        )
-
+        val avatar = findViewById<ImageView>(R.id.ivSettingsAvatar)
+        avatar.setImageResource(android.R.drawable.ic_menu_myplaces)
+        val photo = prefs.getString("profile_photo_uri", null)
         if (!photo.isNullOrBlank()) {
             try {
                 avatar.setImageURI(Uri.parse(photo))
+                if (avatar.drawable == null) {
+                    avatar.setImageResource(android.R.drawable.ic_menu_myplaces)
+                }
             } catch (_: Exception) {
-                avatar.setImageResource(
-                    android.R.drawable.ic_menu_myplaces
-                )
+                avatar.setImageResource(android.R.drawable.ic_menu_myplaces)
             }
         }
-
-        findViewById<View>(R.id.cardSettingsProfile)
-            .setOnClickListener {
-                startActivity(
-                    Intent(this, ProfileActivity::class.java)
-                )
-            }
     }
 
     private fun setupMenu() {
-
         val menuItems = mapOf(
             R.id.rowMyBookings to "Мои бронирования",
             R.id.rowTheme to "Тема",
@@ -88,48 +67,34 @@ class SettingsActivity : AppCompatActivity() {
             R.id.rowHelp to "Помощь",
             R.id.rowInviteFriend to "Пригласи друга"
         )
-
         menuItems.forEach { (id, title) ->
-
             findViewById<View>(id).setOnClickListener {
-
-                Toast.makeText(
-                    this,
-                    "$title — раздел будет реализован далее",
-                    Toast.LENGTH_SHORT
-                ).show()
+                when (id) {
+                    R.id.rowMyBookings -> startActivity(Intent(this, BookingsActivity::class.java))
+                    R.id.rowAddCar -> startActivity(Intent(this, AddCarActivity::class.java))
+                    else -> Toast.makeText(this, "$title: раздел будет реализован далее", Toast.LENGTH_SHORT).show()
+                }
             }
         }
     }
 
     private fun setupBottomNavigation() {
-
-        val navigation = findViewById<BottomNavigationView>(
-            R.id.bottomNavigation
-        )
-
+        val navigation = findViewById<BottomNavigationView>(R.id.bottomNavigation)
         navigation.selectedItemId = R.id.nav_settings
-
         navigation.setOnItemSelectedListener { item ->
-
             when (item.itemId) {
-
                 R.id.nav_home -> {
+                    startActivity(Intent(this, HomeActivity::class.java).addFlags(
+                        Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                    ))
                     finish()
                     true
                 }
-
-                R.id.nav_favorites -> {
-                    Toast.makeText(
-                        this,
-                        "Избранное будет реализовано далее",
-                        Toast.LENGTH_SHORT
-                    ).show()
+                R.id.nav_bookmarks -> {
+                    startActivity(Intent(this, FavoritesActivity::class.java))
                     false
                 }
-
                 R.id.nav_settings -> true
-
                 else -> false
             }
         }

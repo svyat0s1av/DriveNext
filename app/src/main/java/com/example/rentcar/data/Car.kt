@@ -10,7 +10,7 @@ data class Car(
     val model: String,
     val year: Int,
     val transmission: String,
-
-    @SerialName("price_per_day")
-    val pricePerDay: Int
+    @SerialName("price_per_day") val pricePerDay: Int,
+    val fuel: String? = null,
+    @SerialName("image_url") val imageUrl: String? = null
 )
