@@ -9,7 +9,7 @@ import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 
-class BookingDetailsActivity : Lab4Activity() {
+class BookingDetailsActivity : BaseRentalActivity() {
     private var booking: Booking? = null
     private val formatter = DateTimeFormatter.ofPattern("HH:mm, dd.MM.yyyy").withZone(ZoneId.systemDefault())
 

@@ -13,7 +13,7 @@ import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 
-class BookingsActivity : Lab4Activity() {
+class BookingsActivity : BaseRentalActivity() {
     private val formatter = DateTimeFormatter.ofPattern("HH:mm, dd.MM.yyyy").withZone(ZoneId.systemDefault())
 
     override fun onCreate(savedInstanceState: Bundle?) {

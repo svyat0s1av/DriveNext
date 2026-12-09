@@ -1,7 +1,6 @@
 package com.example.rentcar
 
 import android.content.Intent
-import android.os.Bundle
 import android.view.View
 import android.widget.ImageView
 import android.widget.ProgressBar
@@ -20,7 +19,7 @@ import com.google.android.material.button.MaterialButton
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
-abstract class Lab4Activity : AppCompatActivity() {
+abstract class BaseRentalActivity : AppCompatActivity() {
     protected val model by lazy { ViewModelProvider(this)[RentalViewModel::class.java] }
     protected var busy = false
         private set
@@ -60,7 +59,7 @@ abstract class Lab4Activity : AppCompatActivity() {
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                if (!isFinishing) AlertDialog.Builder(this@Lab4Activity).setMessage(error)
+                if (!isFinishing) AlertDialog.Builder(this@BaseRentalActivity).setMessage(error)
                     .setPositiveButton("OK", null).show()
             } finally {
                 busy = false

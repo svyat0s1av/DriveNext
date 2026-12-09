@@ -7,7 +7,7 @@ import android.view.View
 import com.example.rentcar.data.Car
 import com.google.android.material.button.MaterialButton
 
-class CarDetailsActivity : Lab4Activity() {
+class CarDetailsActivity : BaseRentalActivity() {
     private var car: Car? = null
     private var favorite = false
 

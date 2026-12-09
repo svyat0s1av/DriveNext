@@ -16,7 +16,7 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-class RentalActivity : Lab4Activity() {
+class RentalActivity : BaseRentalActivity() {
     private var car: Car? = null
     private val zone = ZoneId.systemDefault()
     private val formatter = DateTimeFormatter.ofPattern("HH:mm, dd.MM.yyyy", Locale("ru", "RU"))

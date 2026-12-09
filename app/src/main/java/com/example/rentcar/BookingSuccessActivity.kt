@@ -5,7 +5,7 @@ import android.os.Bundle
 import androidx.activity.OnBackPressedCallback
 import com.google.android.material.button.MaterialButton
 
-class BookingSuccessActivity : Lab4Activity() {
+class BookingSuccessActivity : BaseRentalActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setup(R.layout.activity_booking_success, "Удачной поездки", false)

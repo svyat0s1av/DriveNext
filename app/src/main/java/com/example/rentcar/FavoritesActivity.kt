@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.rentcar.presentation.home.CarAdapter
 import com.google.android.material.button.MaterialButton
 
-class FavoritesActivity : Lab4Activity() {
+class FavoritesActivity : BaseRentalActivity() {
     private lateinit var adapter: CarAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
