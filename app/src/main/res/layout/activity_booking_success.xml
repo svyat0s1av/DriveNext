@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:id="@+id/lab4Root" android:background="#FFFFFF">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="8dp" android:minHeight="56dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/lab4Back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Назад" android:textAllCaps="false" android:layout_marginTop="0dp" app:cornerRadius="10dp" android:textColor="#291642" style="@style/Widget.MaterialComponents.Button.TextButton" app:strokeColor="#291642"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#291642" android:textSize="20sp" android:layout_marginTop="0dp" android:id="@+id/lab4Title" android:textStyle="bold" android:layout_weight="1" android:gravity="center"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/lab4Progress" android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="center_horizontal" android:indeterminateTint="#291642" android:visibility="gone"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:orientation="vertical" android:padding="16dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:orientation="vertical" android:layout_weight="1" android:gravity="center">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#291642" android:textSize="22sp" android:layout_marginTop="8dp" android:text="Бронирование успешно создано" android:textStyle="bold" android:gravity="center"/>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSuccessBookings" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Перейти к своим бронированиям" android:textAllCaps="false" android:layout_marginTop="8dp" app:cornerRadius="10dp" android:textColor="#291642" style="@style/Widget.MaterialComponents.Button.OutlinedButton" app:strokeColor="#291642"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSuccessHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="Домой" android:textAllCaps="false" android:layout_marginTop="8dp" app:cornerRadius="10dp" android:textColor="#FFFFFF" app:backgroundTint="#291642"/>
+    </LinearLayout>
+</LinearLayout>

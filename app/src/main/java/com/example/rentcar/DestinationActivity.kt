@@ -41,22 +41,6 @@ abstract class DestinationActivity : AppCompatActivity() {
     }
 }
 
-class CarDetailsActivity : DestinationActivity() {
-    override val screenTitle = "Детали"
-}
-
-class RentalActivity : DestinationActivity() {
-    override val screenTitle = "Оформление аренды"
-}
-
-class BookingsActivity : DestinationActivity() {
-    override val screenTitle = "Мои бронирования"
-}
-
-class FavoritesActivity : DestinationActivity() {
-    override val screenTitle = "Избранное"
-}
-
 class AddCarActivity : DestinationActivity() {
     override val screenTitle = "Подключить свой автомобиль"
 }
