@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/carPhotosSection"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="16dp">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/photoGridCenter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <ImageView
+        android:id="@+id/coverPhotoView"
+        style="@style/CarPhotoPreview"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/secondPhotoView"
+        style="@style/CarPhotoPreview"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/photoGridCenter"
+        app:layout_constraintTop_toBottomOf="@id/coverPhotoView" />
+
+    <ImageView
+        android:id="@+id/thirdPhotoView"
+        style="@style/CarPhotoPreview"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toStartOf="@id/photoGridCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/coverPhotoView" />
+
+    <ImageView
+        android:id="@+id/fourthPhotoView"
+        style="@style/CarPhotoPreview"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/photoGridCenter"
+        app:layout_constraintTop_toBottomOf="@id/secondPhotoView" />
+
+    <ImageView
+        android:id="@+id/fifthPhotoView"
+        style="@style/CarPhotoPreview"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="4dp"
+        app:layout_constraintStart_toStartOf="@id/photoGridCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/thirdPhotoView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,6 +1,7 @@
 package com.example.rentcar.data
 
 import io.github.jan.supabase.createSupabaseClient
+import io.github.jan.supabase.storage.Storage
 import io.github.jan.supabase.auth.Auth
 import io.github.jan.supabase.postgrest.Postgrest
 import io.github.jan.supabase.auth.FlowType
@@ -17,6 +18,6 @@ object SupabaseConfig {
             flowType = FlowType.PKCE
         }
         install(Postgrest)
+        install(Storage)
     }
 }
-

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/carAddressSection"
+    style="@style/AddCarSection">
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:labelFor="@id/carAddressInput"
+        android:text="Где расположен ваш автомобиль?" />
+    <EditText
+        android:id="@+id/carAddressInput"
+        style="@style/CarFormInput"
+        android:inputType="textPostalAddress"
+        android:hint="Адрес автомобиля" />
+</LinearLayout>

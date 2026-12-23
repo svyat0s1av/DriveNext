@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/carDetailsSection"
+    style="@style/AddCarSection">
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:labelFor="@id/carYearInput"
+        android:text="Год выпуска" />
+    <EditText
+        android:id="@+id/carYearInput"
+        style="@style/CarFormInput"
+        android:inputType="number"
+        android:maxLength="4"
+        android:hint="Год" />
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:labelFor="@id/carBrandInput"
+        android:text="Марка автомобиля" />
+    <EditText
+        android:id="@+id/carBrandInput"
+        style="@style/CarFormInput"
+        android:inputType="textCapWords"
+        android:hint="Марка" />
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:labelFor="@id/carModelInput"
+        android:text="Модель" />
+    <EditText
+        android:id="@+id/carModelInput"
+        style="@style/CarFormInput"
+        android:inputType="textCapWords"
+        android:hint="Модель" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_car_input"
+        android:padding="3dp">
+        <Spinner
+            android:id="@+id/transmissionSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingEnd="36dp"
+            android:spinnerMode="dropdown"
+            android:background="@null"
+            android:popupBackground="#FFFFFF"
+            android:contentDescription="Трансмиссия" />
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="12dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_transmission_dropdown" />
+    </FrameLayout>
+
+    <EditText
+        android:id="@+id/carMileageInput"
+        style="@style/CarFormInput"
+        android:inputType="number"
+        android:maxLength="12"
+        android:hint="Пробег" />
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:labelFor="@id/carDescriptionInput"
+        android:text="Добавьте описание" />
+    <EditText
+        android:id="@+id/carDescriptionInput"
+        style="@style/CarFormInput"
+        android:inputType="textMultiLine|textCapSentences"
+        android:singleLine="false"
+        android:gravity="top|start"
+        android:lineSpacingExtra="4dp"
+        android:minHeight="156dp"
+        android:hint="Пожалуйста, добавьте дополнительную информацию о вашем автомобиле, которая может быть интересна арендатору. Например, о внутреннем оформлении, мощности и других особенностях вашего автомобиля." />
+</LinearLayout>

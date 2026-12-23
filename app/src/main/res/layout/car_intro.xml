@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ownerIntroSection"
+    style="@style/AddCarSection">
+
+    <TextView
+        style="@style/CarFormLabel"
+        android:layout_marginBottom="0dp"
+        android:text="Узнайте, что включает в себя становление арендодателем в приложении. Присоединяйтесь к тысячам владельцев, зарабатывающих в приложении." />
+
+    <LinearLayout style="@style/OwnerInfoCard">
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/ic_rental_process"
+            android:importantForAccessibility="no" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                style="@style/CarFormLabel"
+                android:text="Как это работает"
+                android:textColor="#121214"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="17sp" />
+            <TextView
+                style="@style/CarFormLabel"
+                android:layout_marginBottom="0dp"
+                android:text="Размещение бесплатное, вы можете устанавливать свои цены, доступность и правила. Получение и возврат автомобиля просты, а оплата производится быстро после каждой поездки."
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OwnerInfoCard">
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/ic_car_insurance"
+            android:importantForAccessibility="no" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                style="@style/CarFormLabel"
+                android:text="Политика страхования"
+                android:textColor="#121214"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="17sp" />
+            <TextView
+                style="@style/CarFormLabel"
+                android:layout_marginBottom="0dp"
+                android:text="Доступны различные уровни защиты автомобиля на случай непредвиденных ситуаций."
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OwnerInfoCard">
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/ic_owner_support"
+            android:importantForAccessibility="no" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                style="@style/CarFormLabel"
+                android:text="Мы поддержим вас"
+                android:textColor="#121214"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="17sp" />
+            <TextView
+                style="@style/CarFormLabel"
+                android:layout_marginBottom="0dp"
+                android:text="От проверки арендаторов до поддержки клиентов вы всегда можете делиться своим автомобилем с уверенностью."
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -40,7 +40,3 @@ abstract class DestinationActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.btnDestinationBack).setOnClickListener { finish() }
     }
 }
-
-class AddCarActivity : DestinationActivity() {
-    override val screenTitle = "Подключить свой автомобиль"
-}
